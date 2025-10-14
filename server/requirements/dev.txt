@@ -1,0 +1,6 @@
+pytest
+pytest-django
+factory_boy
+pytest-cov
+ruff
+black

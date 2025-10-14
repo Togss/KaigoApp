@@ -1,0 +1,20 @@
+# Python
+venv/
+server/.venv/
+__pycache__/
+*.pyc
+/media/
+/staticfiles/
+
+# Node/Flutter
+mobile/kaigo_app/.dart_tool/
+mobile/kaigo_app/.packages
+mobile/kaigo_app/build/
+
+# Env
+.env
+**/.env
+
+# OS
+.DS_Store
+Thumbs.db
