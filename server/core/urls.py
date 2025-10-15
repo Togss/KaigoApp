@@ -1,6 +1,11 @@
+from django.contrib import admin
+from django.urls import path, include
 from django.http import HttpResponse
-from django.urls import path
+
+def health_check(request):
+    return HttpResponse("OK")
 
 urlpatterns = [
-    path("health/", lambda r: HttpResponse("ok")),
+    path("admin/", admin.site.urls),
+    path("health/", health_check),
 ]
